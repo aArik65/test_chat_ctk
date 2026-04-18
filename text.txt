@@ -1,6 +1,5 @@
 git config --global user.name "aArik65"
 
-
+github
 git config --global user.email "ytouber65@gmail.com"
-
-ADDED NEW LINE
+ADDED NEW LINE 2222
